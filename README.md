@@ -12,7 +12,7 @@ the answer.
 
 | Harness | Model | Image |
 | --- | --- | --- |
-| [jev](jev/) | TypeSafe's [Jev](https://docs.typesafe.ai), a decision model | `ghcr.io/airohq/agent-harnesses/jev` |
+| [jev](jev/) | TypeSafe's [Jev](https://docs.typesafe.ai), a decision model | `ghcr.io/nukindinc/agent-harnesses/jev` |
 
 Each harness is its own Go module with its own CI workflow.
 
@@ -29,7 +29,7 @@ it replaces `workload.image` in a Harness of the same kind (`claude: {}` or
 
 | Toolset | Adds | Images |
 | --- | --- | --- |
-| [go](toolsets/go/) | Go, a C compiler for cgo and `-race`, `make`, `curl` | `ghcr.io/airohq/agent-harnesses/claude-go`, `ghcr.io/airohq/agent-harnesses/codex-go` |
+| [go](toolsets/go/) | Go, a C compiler for cgo and `-race`, `make`, `curl` | `ghcr.io/nukindinc/agent-harnesses/claude-go`, `ghcr.io/nukindinc/agent-harnesses/codex-go` |
 
 Every toolset image also carries Claude Code managed settings
 ([`claude-managed-settings.json`](toolsets/claude-managed-settings.json)) that

@@ -18,7 +18,7 @@ concurrency:
 
 jobs:
   # Builds each Kagent harness image with a toolset added, and publishes it
-  # from main as ghcr.io/airohq/agent-harnesses/<name>, tagged with the commit.
+  # from main as ghcr.io/nukindinc/agent-harnesses/<name>, tagged with the commit.
   # Kagent runs harness images by digest, so nothing uses a moving tag. When
   # Kagent upgrades, update the harness digests below.
   build:

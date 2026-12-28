@@ -51,7 +51,7 @@ metadata:
 spec:
   byo: {}
   workload:
-    image: ghcr.io/airohq/agent-harnesses/jev@sha256:<digest>
+    image: ghcr.io/nukindinc/agent-harnesses/jev@sha256:<digest>
     command: ["/jev-harness"]
   substrate:
     workerPoolRef: {name: kagent-default}

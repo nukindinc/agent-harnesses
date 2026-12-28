@@ -32,7 +32,7 @@ jobs:
       - run: go vet ./...
       - run: go test -race ./...
 
-  # Publishes ghcr.io/airohq/agent-harnesses/jev from main, tagged with the
+  # Publishes ghcr.io/nukindinc/agent-harnesses/jev from main, tagged with the
   # commit. Kagent runs harness images by digest, so nothing uses a moving tag.
   publish:
     needs: test

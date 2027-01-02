@@ -37,7 +37,7 @@ turn off commit and pull request attribution. Kagent's Claude harness ignores
 user settings, so managed settings are the only place for them.
 
 Git needs nothing from the image: ADLC configures it in every
-Harness's env (airohq/adlc#115).
+Harness's env (nukindinc/adlc#115).
 
 The [toolsets workflow](.github/workflows/toolsets.yml) lists the images: a
 name, a toolset and the Kagent harness image it builds on, pinned by digest.

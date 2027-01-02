@@ -1,4 +1,4 @@
-module github.com/airohq/agent-harnesses/jev
+module github.com/nukindinc/agent-harnesses/jev
 
 go 1.27.5
 
